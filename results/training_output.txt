@@ -1,0 +1,18 @@
+Training a 2-layer network (own autograd engine only) on sklearn digits
+(64 features, 10 classes, ~1800 samples -- not IRIS)
+
+epoch   0 | loss 1.4522 | train_acc 0.8532 | test_acc 0.8556
+epoch   5 | loss 0.1849 | train_acc 0.9701 | test_acc 0.9556
+epoch  10 | loss 0.1120 | train_acc 0.9840 | test_acc 0.9639
+epoch  15 | loss 0.0786 | train_acc 0.9882 | test_acc 0.9694
+epoch  20 | loss 0.0587 | train_acc 0.9916 | test_acc 0.9694
+epoch  25 | loss 0.0478 | train_acc 0.9965 | test_acc 0.9694
+epoch  30 | loss 0.0386 | train_acc 0.9972 | test_acc 0.9722
+epoch  35 | loss 0.0323 | train_acc 0.9972 | test_acc 0.9722
+epoch  40 | loss 0.0276 | train_acc 0.9986 | test_acc 0.9750
+epoch  45 | loss 0.0234 | train_acc 0.9986 | test_acc 0.9750
+epoch  50 | loss 0.0212 | train_acc 0.9986 | test_acc 0.9750
+epoch  55 | loss 0.0185 | train_acc 0.9993 | test_acc 0.9750
+epoch  59 | loss 0.0167 | train_acc 0.9993 | test_acc 0.9722
+
+Final test accuracy: 0.9722
